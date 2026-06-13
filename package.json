@@ -1,0 +1,19 @@
+{
+  "name": "swift-data-custom-backend",
+  "version": "1.0.0",
+  "scripts": {
+    "server": "pnpm --filter server",
+    "server:dev": "pnpm server dev",
+    "server:migrate": "pnpm server migrate",
+    "server:migration": "pnpm server migration"
+  },
+  "keywords": [],
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "^11.6.0",
+      "onFail": "download"
+    }
+  },
+  "type": "module"
+}

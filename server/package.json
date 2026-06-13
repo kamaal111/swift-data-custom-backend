@@ -1,0 +1,26 @@
+{
+  "name": "server",
+  "type": "module",
+  "main": "src/index.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "node --watch --inspect --env-file=.env .",
+    "migrate": "node --env-file=.env --run migrate:raw",
+    "migrate:raw": "drizzle-kit migrate",
+    "migration": "node --env-file=.env --run migration:raw",
+    "migration:raw": "drizzle-kit generate",
+    "start": "node ."
+  },
+  "dependencies": {
+    "@hono/node-server": "^2.0.4",
+    "@libsql/client": "^0.15.15",
+    "drizzle-orm": "^0.45.2",
+    "hono": "^4.12.25",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.3",
+    "drizzle-kit": "^0.31.10",
+    "typescript": "^6.0.3"
+  }
+}
