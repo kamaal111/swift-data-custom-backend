@@ -1,0 +1,52 @@
+server/package.json
+  s_6073ad6be0b24d::t_c75ae7c8f15920 16
+  s_9d1c63ed797b82::t_527701ff0b6329 8-11
+server/src/db/schema.ts
+  s_e5dcc725bd7172::t_11832d23604046 1-9,13
+  s_2c2af10c0e502c::t_682a483ad7950c 12
+  s_2c2af10c0e502c::t_fcd5ba10b496fd 10-11
+server/src/index.ts
+  s_2c2af10c0e502c::t_e2ec1f5d12a7dc 4
+  s_6073ad6be0b24d::t_bebb1d6e39576b 2-3,5-27
+  s_2c2af10c0e502c::t_15dc6de9f6d45d 62-75
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.6",
+  "base_commit_sha": "d2798d2e7b9a0b8c1e0060a4e52cc72134abcac1",
+  "prompts": {},
+  "sessions": {
+    "s_2c2af10c0e502c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019ec615-85e8-7f13-8691-c4a30eddc078",
+        "model": "gpt-5.4"
+      },
+      "human_author": null
+    },
+    "s_6073ad6be0b24d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019ec245-eaca-7500-b8f0-f920fb8fed2d",
+        "model": "gpt-5.4"
+      },
+      "human_author": "Kamaal Farah <kamaal.f1@gmail.com>"
+    },
+    "s_9d1c63ed797b82": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019ec5fa-6135-7a03-9a59-66741bffd918",
+        "model": "gpt-5.4"
+      },
+      "human_author": null
+    },
+    "s_e5dcc725bd7172": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019ec5f4-10be-7fa0-97f6-ae756037bcaf",
+        "model": "gpt-5.4"
+      },
+      "human_author": "Kamaal Farah <kamaal.f1@gmail.com>"
+    }
+  }
+}
