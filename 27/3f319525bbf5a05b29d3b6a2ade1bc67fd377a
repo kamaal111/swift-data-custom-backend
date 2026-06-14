@@ -1,0 +1,31 @@
+server/src/index.ts
+  s_6073ad6be0b24d::t_bebb1d6e39576b 2-10
+server/src/db/schema.ts
+  s_e5dcc725bd7172::t_11832d23604046 1-12
+server/package.json
+  s_6073ad6be0b24d::t_c75ae7c8f15920 14
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.6",
+  "base_commit_sha": "273f319525bbf5a05b29d3b6a2ade1bc67fd377a",
+  "prompts": {},
+  "sessions": {
+    "s_6073ad6be0b24d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019ec245-eaca-7500-b8f0-f920fb8fed2d",
+        "model": "gpt-5.4"
+      },
+      "human_author": "Kamaal Farah <kamaal.f1@gmail.com>"
+    },
+    "s_e5dcc725bd7172": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019ec5f4-10be-7fa0-97f6-ae756037bcaf",
+        "model": "gpt-5.4"
+      },
+      "human_author": "Kamaal Farah <kamaal.f1@gmail.com>"
+    }
+  }
+}
